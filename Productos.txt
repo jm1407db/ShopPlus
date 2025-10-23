@@ -1,0 +1,4 @@
+P001,Leche Deslactosada,4500.0,54
+P002,Pan Tajado Integral,6200.5,55
+P003,Huevos AA x12,18000.0,25
+P004,Cafe Molido 500g,21000.0,40

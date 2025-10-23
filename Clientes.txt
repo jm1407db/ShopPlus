@@ -1,0 +1,4 @@
+Carlos Sanchez,carlos.s@gmail.com,mipassword
+Maria Rodriguez,maria.r@hotmail.com,gatitoFeliz22
+Andres Vargas,andres.vargas@outlook.com,javaEsGenial
+julian,jm8q,123
